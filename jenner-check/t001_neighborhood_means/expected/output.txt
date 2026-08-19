@@ -1,0 +1,18 @@
+               Research Question: How does the sales price of houses vary with respect to neighborhoods?
+                    Rationale: This analysis will help identify expensive and cheaper neighborhoods.
+                The table shows the average sale price for each neighborhood with decreasing sale price.
+
+
+  Obs        Neighborhood          SalePrice
+-----  ------------------  -----------------
+    1  Somerset                       194832
+    2  Sawyer                         184881
+    3  Gilbert                        183008
+    4  Edwards             179507.6666666667
+    5  Old Town                       175233
+    6  Northridge Heights  174972.3333333333
+    7                               172297.9
+    8  North Ames                   167381.5
+    9  College Creek                156772.5
+   10  Brookside                    155092.5
+

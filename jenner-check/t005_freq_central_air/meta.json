@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_freq_central_air",
+  "source_file": "STAT6250-01_w17-team-6_project2_data_analysis_by_MM.sas",
+  "source_blob_sha": "95b50036286710fd40ad59af246d124b5a81335f",
+  "source_commit": "4b9b95d91fd83fb84b439217f70991e6dae4aa42",
+  "notes": "Second research question (central air vs sale price): PROC FREQ crosstabs SalePrice (bucketed by the repo's spfmt format) against Central_Air (relabeled by the repo's $cafmt format), both formats defined in STAT6250-01_w17-team-6_project2_data_preparation.sas. Ran against the 30-row synthetic ames_housing_analytic_file."
+}

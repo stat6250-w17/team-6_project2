@@ -1,0 +1,14 @@
+Research Question: What are the preferred number of rooms for homebuyers and how does the selling price vary with the number of rooms in a house?
+
+                                                   The FREQ Procedure
+
+TotRms_AbvGrd    Frequency
+---------------------------
+7                        9
+9                        8
+6                        5
+8                        4
+10                       3
+5                        1
+Research Question: What are the preferred number of rooms for homebuyers and how does the selling price vary with the number of rooms in a house?
+

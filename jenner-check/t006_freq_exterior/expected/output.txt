@@ -1,0 +1,12 @@
+Question: What are the top 3 type of exterior covering on house in Ames, Iowa that was involved in a sale between AY 2006-2008 and 2009-2010?
+
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+Exterior_1st    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+MetalSd                 8     26.67            8        26.67
+HdBoard                 7     23.33           15        50.00
+Plywood                 6     20.00           21        70.00
+VinylSd                 5     16.67           26        86.67
+WdSdng                  4     13.33           30       100.00

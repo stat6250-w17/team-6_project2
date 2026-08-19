@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_freq_exterior",
+  "source_file": "STAT6250-01_w17-team-6_project2_data_analysis_by_WH.sas",
+  "source_blob_sha": "cfed6d0b8183eb083ba64630bbee23084c26ae68",
+  "source_commit": "4b9b95d91fd83fb84b439217f70991e6dae4aa42",
+  "notes": "Second research question (top exterior coverings): PROC FREQ order=freq lists Exterior_1st. The source line reads 'proq freq' -- a one-character typo for 'proc freq' -- corrected here since that's the only change needed to run the cell as the author intended; real SAS would reject 'proq' the same way. Ran against the 30-row synthetic ames_housing_analytic_file."
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T02:15:00Z",
+  "_captured_run_id": "see_run_log",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 30 rows from DATALINES.",
+    "NOTE: Wrote ames_housing_analytic_file (30 rows, 18 columns).",
+    "NOTE: ODS Graphics is ON (width=640px, height=8in, format=SVG).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg",
+    "NOTE: ODS Graphics is OFF."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

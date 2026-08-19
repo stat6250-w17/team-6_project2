@@ -1,0 +1,39 @@
+         Research Question: What are the significant variables that highly impact the selling price of a house?
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: Log_SalePrice                                            
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   6         0.74464      0.12411     46.13    <.0001
+Error                  23         0.06188      0.00269                    
+Corrected Total        29         0.80652                                 
+
+Root MSE           0.05187    R-Square            0.9233
+Dependent Mean      12.04378    Adj R-Sq            0.9033
+Coeff Var          0.43068
+
+                                                                     Parameter Estimates                                                                      
+
+Variable                                            Label                                                     DF  Estimate  Standard Error   t Value  Pr > |t|
+--------------------------------------------------  --------------------------------------------------  --------  --------  --------------  --------  --------
+Intercept                                           Intercept                                                  1  11.39025         0.05704    199.70    <.0001
+Total square feet of basement area                  Total square feet of basement area                         1   0.00023         0.00002     13.47    <.0001
+Lot size in square feet                             Lot size in square feet                                    1   0.00002         0.00000      7.31    <.0001
+Size of garage in square feet                       Size of garage in square feet                              1   0.00028         0.00006      4.89    <.0001
+Rates the overall material and finish of the house  Rates the overall material and finish of the house         1   0.01539         0.00558      2.76    0.0112
+Full bathrooms above grade                          Full bathrooms above grade                                 1   0.04096         0.01440      2.85    0.0092
+Number of fireplaces                                Number of fireplaces                                       1  -0.03201         0.01479     -2.16    0.0410
+
+               Summary of Stepwise Selection               
+
+    Step  Variable Entered/Removed  Variable         Pr > F
+--------  ------------------------  -------------  --------
+       1  Entered                   total_bsmt_sf    <.0001
+       2  Entered                   lot_area         <.0001
+       3  Entered                   garage_area      0.0051
+       4  Entered                   overall_cond     0.0023
+       5  Entered                   full_bath        0.0166
+       6  Entered                   fireplaces       0.0410
+

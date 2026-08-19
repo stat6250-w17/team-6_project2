@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sgplot_reg_rooms",
+  "source_file": "STAT6250-01_w17-team-6_project2_data_analysis_by_BG.sas",
+  "source_blob_sha": "9f22db81443c043ae75e0a2a4149c4f89e937cc3",
+  "source_commit": "4b9b95d91fd83fb84b439217f70991e6dae4aa42",
+  "notes": "Fourth research question (rooms vs price): PROC FREQ tabulates TotRms_AbvGrd, then PROC SGPLOT REG fits a scatter + regression line of SalePrice against TotRms_AbvGrd. Ran against the 30-row synthetic ames_housing_analytic_file. Produces ods_output/sgplot.svg and .png."
+}
