@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_corr_features",
+  "source_file": "STAT6250-01_w17-team-6_project2_data_analysis_by_BG.sas",
+  "source_blob_sha": "9f22db81443c043ae75e0a2a4149c4f89e937cc3",
+  "source_commit": "4b9b95d91fd83fb84b439217f70991e6dae4aa42",
+  "notes": "Second research question (feature correlations): PROC CORR against 12 numeric features plus SalePrice, with the repo's variable labels preserved. Ran against the 30-row synthetic ames_housing_analytic_file. Pool_Area is constant (0) across the synthetic rows, so its correlation cells print as missing ('.') -- expected PROC CORR behavior for zero-variance variables, not a defect."
+}

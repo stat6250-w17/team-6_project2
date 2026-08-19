@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_neighborhood_means",
+  "source_file": "STAT6250-01_w17-team-6_project2_data_analysis_by_BG.sas",
+  "source_blob_sha": "9f22db81443c043ae75e0a2a4149c4f89e937cc3",
+  "source_commit": "4b9b95d91fd83fb84b439217f70991e6dae4aa42",
+  "notes": "First research-question cell (neighborhood vs sale price): PROC MEANS computes per-neighborhood mean SalePrice, PROC SORT orders descending, PROC PRINT displays with the repo's $neighborfmt format (from the data-prep file). Ran against 30 rows of synthetic data matching the ames_housing_analytic_file schema built by the repo's data-preparation script from the public Ames, IA housing dataset (data/AmesHousing_Data*.xls). Banner comment reworded to avoid an embedded double-quote (unrelated Jenner comment-parsing quirk, not filed as a new bug this campaign)."
+}

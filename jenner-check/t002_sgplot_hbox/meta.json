@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sgplot_hbox",
+  "source_file": "STAT6250-01_w17-team-6_project2_data_analysis_by_BG.sas",
+  "source_blob_sha": "9f22db81443c043ae75e0a2a4149c4f89e937cc3",
+  "source_commit": "4b9b95d91fd83fb84b439217f70991e6dae4aa42",
+  "notes": "Second half of the neighborhood-vs-price cell: PROC SGPLOT HBOX renders a boxplot of SalePrice by Neighborhood with ODS Graphics on. Ran against the same 30-row synthetic ames_housing_analytic_file as t001. Produces ods_output/sgplot.svg and .png."
+}

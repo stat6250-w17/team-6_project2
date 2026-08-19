@@ -1,0 +1,19 @@
+Research Question 2: Does the presence of a central air conditioner in the home have an relationship with the sale price?
+
+                                                   The FREQ Procedure
+
+Table of SalePrice by Central_Air
+
+Frequency
+Percent
+
+SalePrice            |         0 |         1 |      Total
+---------------------+-----------+-----------+-----------
+$100,000 to $199,999 |         4 |        21 |         25
+                     |     13.33 |     70.00 |      83.33
+---------------------+-----------+-----------+-----------
+$200,000 to $299,999 |         1 |         4 |          5
+                     |      3.33 |     13.33 |      16.67
+---------------------+-----------+-----------+-----------
+Total                |         5 |        25 |         30
+

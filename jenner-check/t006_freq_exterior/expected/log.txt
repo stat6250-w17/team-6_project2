@@ -1,0 +1,13 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ames_housing_analytic_file
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote ames_housing_analytic_file (30 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Question: What are the top 3 type of exterior covering on house in Ames, Iowa that was involved in a sale between AY 2006-2008 and 2009-2010?.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
